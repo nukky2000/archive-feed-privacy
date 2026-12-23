@@ -1,0 +1,18 @@
+/* プライバシーポリシー：一覧の画面と同じ紙・インク・蛍光ペン。配色は端末の設定に合わせる。 */
+:root{color-scheme:light;--paper:#f5f6f8;--panel:#ffffff;--ink:#17213a;--muted:#59627a;--edge:#dde0e7;--selected:#2440c4;--marker:#ffe04a;--field:#e8ebf0;
+  font:14px/1.9 system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Yu Gothic UI","Meiryo",sans-serif;background:var(--paper);color:var(--ink)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#0f1629;--panel:#172038;--ink:#e8ebf5;--muted:#9ba6c2;--edge:#243051;--selected:#9db0ff;--marker:rgb(255 214 51/.32);--field:#1b2542}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);-webkit-font-smoothing:antialiased}
+main{max-width:780px;margin:0 auto;padding:56px 24px 88px}
+.eyebrow{margin:0;color:var(--muted);font-size:13px;font-weight:700}
+h1{margin:4px 0 0;font-size:clamp(26px,5vw,32px);font-weight:800;line-height:1.5;letter-spacing:-.01em}
+.date{margin:6px 0 28px;padding-bottom:22px;border-bottom:2px solid var(--ink);color:var(--muted);font-size:13px}
+h2{margin:40px 0 10px;font-size:20px;font-weight:800;line-height:1.5}
+p,li{margin:0 0 12px;font-size:14px;overflow-wrap:anywhere}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li::marker{color:var(--muted)}
+strong{font-weight:700}
+a{color:var(--selected);text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--selected);outline-offset:3px;border-radius:2px}
+code{padding:.1em .4em;border-radius:4px;background:var(--field);font:.9em ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;overflow-wrap:anywhere}
